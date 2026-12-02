@@ -1,4 +1,13 @@
-# Hi, I'm Will 👋
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Will St John-Bacon. Software engineer and MSc Artificial Intelligence student at the University of Bath." width="100%">
+</picture>
+
+**[Website](https://willstjohnbacon.github.io)** · **[LinkedIn](https://www.linkedin.com/in/william-st-john-bacon-22254823a/)**
+
+</div>
 
 Software engineer at **JPMorganChase**, currently studying for an **MSc in Artificial Intelligence at the University of Bath**. Based in Bournemouth.
 
@@ -15,32 +24,24 @@ I like building web apps and developer tooling, and I'm moving further into appl
 
 ## Skills
 
-**Languages**<br>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-**Frontend**<br>
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white)
-
-**Cloud and infrastructure**<br>
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
-**Testing and tooling**<br>
-![Nx](https://img.shields.io/badge/Nx-143055?style=flat&logo=nx&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
-![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat&logo=cucumber&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
+  <img src="assets/skills-light.svg" alt="Skills: TypeScript, Python, Angular, AWS, Terraform, Cloudflare, Docker, Nx, Playwright, Cucumber, Vitest." width="100%">
+</picture>
 
 ## Education
 
-- **MSc Artificial Intelligence**, University of Bath (2026-)
-- **BSc Digital & Technology Solutions (Software Engineering)**, University of Bath (2022-2026)
-- **Computer Science, Mathematics, Music**, Bryanston School (2020-2022)
-
-## Elsewhere
-
-- [Website](https://willstjohnbacon.github.io)
-- Connect with me on [LinkedIn](https://www.linkedin.com/in/william-st-john-bacon-22254823a/)
+<table>
+  <tr>
+    <td nowrap><b>2026 – now</b></td>
+    <td><b>MSc Artificial Intelligence</b><br>University of Bath</td>
+  </tr>
+  <tr>
+    <td nowrap><b>2022 – 2026</b></td>
+    <td><b>BSc Digital &amp; Technology Solutions (Software Engineering)</b><br>University of Bath</td>
+  </tr>
+  <tr>
+    <td nowrap><b>2020 – 2022</b></td>
+    <td><b>Computer Science, Mathematics, Music</b><br>Bryanston School</td>
+  </tr>
+</table>
