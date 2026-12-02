@@ -28,3 +28,4 @@ I like building web apps and developer tooling, and I'm moving further into appl
 ## Elsewhere
 
 [Website](https://willstjohnbacon.github.io)
+Connect with me on [LinkedIn](https://www.linkedin.com/in/william-st-john-bacon-22254823a/)!
