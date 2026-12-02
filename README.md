@@ -26,7 +26,7 @@ I like building web apps and developer tooling, and I'm moving further into appl
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" alt="Skills: TypeScript, Python, Angular, AWS, Terraform, Cloudflare, Docker, Nx, Playwright, Cucumber, Vitest." width="100%">
+  <img src="assets/skills-light.svg" alt="Skills: TypeScript, Python, Angular, AWS, Terraform, Cloudflare, Docker, Nx, Playwright, Cucumber, Vitest. AI and agents: OpenCode, Ollama, Claude, Gemini." width="100%">
 </picture>
 
 ## Education
