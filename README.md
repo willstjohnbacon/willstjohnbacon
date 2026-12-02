@@ -23,9 +23,11 @@ I like building web apps and developer tooling, and I'm moving further into appl
 
 ## Education
 
-- **MSc Artificial Intelligence**, University of Bath (in progress)
+- **MSc Artificial Intelligence**, University of Bath (2026-)
+- **BSc Digital & Technology Solutions (Software Engineering)**, University of Bath (2022-2026)
+- **Computer Science, Mathematics, Music**, Bryanston School (2020-2022)
 
 ## Elsewhere
 
 - [Website](https://willstjohnbacon.github.io)
-- Connect with me on [LinkedIn](https://www.linkedin.com/in/william-st-john-bacon-22254823a/)!
+- Connect with me on [LinkedIn](https://www.linkedin.com/in/william-st-john-bacon-22254823a/)
