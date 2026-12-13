@@ -17,11 +17,6 @@ I like building web apps and developer tooling, and I'm moving further into appl
 
 - **MSc Artificial Intelligence, University of Bath** (current)
 
-## Projects
-
-- **[willstjohnbacon.github.io](https://willstjohnbacon.github.io)** is my personal site, built with Angular and zoneless change detection. The hero is a generative score synthesised in the browser with the Web Audio API, with piano, saxophone and voice timbres built from oscillators and filters.
-- **[nx-bdd](https://github.com/willstjohnbacon/nx-bdd)** is an Nx plugin that sets up end-to-end BDD testing across a workspace with Playwright, Cucumber and Allure from one generator.
-
 ## Skills
 
 <picture>
