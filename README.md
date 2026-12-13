@@ -34,14 +34,17 @@ I like building web apps and developer tooling, and I'm moving further into appl
 <table>
   <tr>
     <td nowrap><b>2026 – now</b></td>
+    <td align="center"><a href="https://www.bath.ac.uk/"><img src="assets/bath.svg" alt="University of Bath" width="36" height="36"></a></td>
     <td><b>MSc Artificial Intelligence</b><br><a href="https://www.bath.ac.uk/">University of Bath</a></td>
   </tr>
   <tr>
     <td nowrap><b>2022 – 2026</b></td>
+    <td align="center"><a href="https://www.exeter.ac.uk/"><img src="assets/exeter.svg" alt="University of Exeter" width="36" height="36"></a></td>
     <td><b>BSc Digital &amp; Technology Solutions (Software Engineering)</b><br><a href="https://www.exeter.ac.uk/">University of Exeter</a></td>
   </tr>
   <tr>
     <td nowrap><b>2020 – 2022</b></td>
+    <td align="center"><a href="https://www.bryanston.co.uk/"><img src="assets/bryanston.png" alt="Bryanston School" width="36" height="36"></a></td>
     <td><b>Computer Science, Mathematics, Music</b><br><a href="https://www.bryanston.co.uk/">Bryanston School</a></td>
   </tr>
 </table>
